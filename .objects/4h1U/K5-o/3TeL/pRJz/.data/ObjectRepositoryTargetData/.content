@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="t5e9i3B150SrqmIJo80tAA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="brainyquote.com/topics/health-quotes" CVScreenId="f2527819-3978-424f-92a2-77ede459f44d" CvType="AnyWordGroup" DesignTimeRectangle="969, 457, 910, 43" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='pos_1_2' tag='A' type='' class='bq-aut qa_107856 oncl_a' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="a2bb6bca-5a9c-462f-b014-585f44f205a7" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Health Quotes - BrainyQuote' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="6017eb11419af0a5abaaeb40116b5fcb.png" xmlns="">0EchmMpgF8UmYtJj83YN0-w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

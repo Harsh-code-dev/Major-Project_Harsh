@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="aQ3zAhzdG0exJ3XIO55QNg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="brainyquote.com/topics/health-quotes" CVScreenId="f2527819-3978-424f-92a2-77ede459f44d" CvElementArea="1818, 406, 37, 45" CvType="ArrowButton" DesignTimeRectangle="999, 409, 850, 39" FullSelectorArgument="&lt;webctrl parentid='pos_1_2' tag='DIV' /&gt;" Guid="7af8f946-8608-4ef0-9792-65302ee009f0" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Health Quotes - BrainyQuote' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9ae48bab0780d4cd23bb95b754ee293a.png" xmlns="">0BKFS94c0ZkikOdWrTZK0dQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

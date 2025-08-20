@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Health Quotes - BrainyQuote - Google C",
+  "Type": "Screen",
+  "Id": "mRmpDUIaK0q-Dk-6Zgam0A",
+  "Reference": "8Z9zx1rMTUeqlsBliVkGrw/mRmpDUIaK0q-Dk-6Zgam0A",
+  "ParentRef": "8Z9zx1rMTUeqlsBliVkGrw/A3xpH60Mk0qoEX0yeBpfIA",
+  "Created": "2025-08-13T07:35:11.1880511Z",
+  "Updated": "2025-08-13T07:35:11.1880511Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

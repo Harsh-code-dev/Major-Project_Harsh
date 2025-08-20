@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Health Quotes - BrainyQuote",
+  "Type": "Screen",
+  "Id": "3TeL5cuZgEGMTFdA5ZwCpQ",
+  "Reference": "8Z9zx1rMTUeqlsBliVkGrw/3TeL5cuZgEGMTFdA5ZwCpQ",
+  "ParentRef": "8Z9zx1rMTUeqlsBliVkGrw/K5-onDe-GEy6ATeeuFSC8Q",
+  "Created": "2025-08-13T07:36:23.1863916Z",
+  "Updated": "2025-08-13T07:36:23.1863916Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
